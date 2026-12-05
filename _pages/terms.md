@@ -14,7 +14,7 @@ By using PixFace you agree to be bound by these Terms. If you disagree with any 
 
 ### Data
 
-PixFace processes many edits on your device. Background removal and effects that require subject separation send the image being processed to our servers and an external image-processing provider. Our [Privacy Policy](/privacypolicy/) explains how photos, identifiers, usage information, purchase records, and other information are handled, including retention and your privacy choices.
+Our [Privacy Policy](/privacypolicy/) explains how we and our service providers handle your information, including the content you choose to use in PixFace, how information is used and shared, and your privacy choices.
 
 ### Subscriptions
 
