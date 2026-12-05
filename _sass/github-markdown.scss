@@ -277,7 +277,7 @@ Markdown CSS adopted from https://github.com/sindresorhus/github-markdown-css
 }
 
 .markdown-body a {
-  color: $accent-color;
+  color: darken($accent-color, 40%);
   text-decoration: none;
 }
 
