@@ -18,7 +18,7 @@ Our [Privacy Policy](/privacypolicy/) explains how we and our service providers 
 
 ### Subscriptions
 
-The usage of the app is billed on a subscription basis. You will be billed in advance on a recurring and periodic basis ("Billing Cycle"). Billing cycles are set on a monthly and yearly basis.
+Subscriptions are billed in advance on a recurring basis ("Billing Cycle"). The price and billing period depend on the subscription you choose and are shown in the app before you confirm your purchase.
 
 At the end of each Billing Cycle, your Subscription will automatically renew under the exact same conditions unless you cancel it. You may cancel your Subscription renewal at any time either through your App Store.
 
@@ -26,7 +26,7 @@ The App are not being sold to you; rather, you are being granted or purchasing a
 
 ### Free Trial
 
-PixFace offers every Annual Subscription with a free trial for a limited period of time ("Free Trial"), which can only be availed once.
+PixFace may offer a free trial for eligible subscriptions ("Free Trial"). The trial duration and eligibility conditions are shown in the app before you subscribe.
 
 You may be required to enter your billing information in order to sign up for the Free Trial.
 
