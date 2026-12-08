@@ -32,7 +32,10 @@
 	{% endif %}
 
 	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
-	<link rel="stylesheet" href="{{ '/main.css' | relative_url }}">
+  {%- comment -%}Keep a returning visitor's cached CSS in sync with each deployment's HTML.{%- endcomment -%}
+  {% assign style_version = site.github.build_revision %}
+  {% unless style_version %}{% assign style_version = site.time | date: '%s' %}{% endunless %}
+	<link rel="stylesheet" href="{{ '/main.css' | relative_url }}?v={{ style_version | escape }}">
 
   {% if page.url == '/' %}{% include structured-data.html %}{% endif %}
 

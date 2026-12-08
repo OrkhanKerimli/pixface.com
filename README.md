@@ -23,7 +23,9 @@ python3 scripts/check-seo.py _site
 bundle exec jekyll serve
 ```
 
-The checker uses Python 3.9+ with no extra dependencies. It validates every built HTML page, unique titles/descriptions, one H1 per page, canonical/social metadata, JSON-LD, visible FAQ consistency, local assets and link fragments, the sitemap and robots file. It also checks that research notes and full-resolution originals are excluded.
+The checker uses Python 3.9+ with no extra dependencies. It validates every built HTML page, unique titles/descriptions, one H1 per page, canonical/social metadata, JSON-LD, visible FAQ consistency, local assets and link fragments, the sitemap and robots file. It also checks that research notes and full-resolution originals are excluded, and every page references the same versioned stylesheet containing the landing-page styles.
+
+The stylesheet URL includes the GitHub Pages build revision (or the build timestamp locally). Keep this version when editing the head: reusing `/main.css` without a version can combine new HTML with a returning visitor's cached old layout, especially immediately after publishing.
 
 In this change, the production build was verified with Jekyll 3.10.0 (the GitHub Pages Jekyll version), plus its Markdown parser, using an isolated temporary bundle. The supplied system Ruby 2.6 cannot resolve the latest transitive dependencies of the unpinned `github-pages` Gemfile; use a current Ruby for a regular `bundle install`.
 

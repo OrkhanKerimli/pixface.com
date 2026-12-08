@@ -6,7 +6,7 @@ import sys
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 
 
 class Element:
@@ -69,6 +69,7 @@ def main():
     check(files, f'No built HTML found in {root}')
     docs = {p: Document(p.read_text()).root for p in files}
     canonicals, titles, descriptions = set(), set(), set()
+    stylesheets = set()
 
     def resolve(value, page_url):
         url = urlsplit(urljoin(page_url, value))
@@ -106,6 +107,14 @@ def main():
         resolve(metas['og:image'], page_url)
         check('1560982234' in metas.get('apple-itunes-app', ''), f'{relative}: missing smart banner')
         check('noindex' not in metas.get('robots', ''), f'{relative}: unexpected noindex')
+        local_styles = [n.attrs['href'] for n in doc.find('link')
+                        if n.attrs.get('rel') == 'stylesheet'
+                        and urlsplit(n.attrs.get('href', '')).path == '/main.css']
+        check(len(local_styles) == 1, f'{relative}: expected one main stylesheet')
+        version = parse_qs(urlsplit(local_styles[0]).query).get('v', [''])[0]
+        check(bool(re.fullmatch(r'[a-f0-9]{40}|\d{10,}', version)),
+              f'{relative}: missing CSS deployment version; returning visitors may see stale styles')
+        stylesheets.add(local_styles[0])
         for tag, attr in [('a', 'href'), ('link', 'href'), ('img', 'src'), ('script', 'src')]:
             for node in doc.find(tag):
                 if attr in node.attrs:
@@ -119,6 +128,10 @@ def main():
             if script.attrs.get('type') == 'application/ld+json':
                 json.loads(script.text())
 
+    check(len(stylesheets) == 1, 'Pages use different stylesheet versions')
+    css = (root / 'main.css').read_text()
+    check('.landingContent' in css and '.heroHeading' in css,
+          'Built stylesheet is missing landing-page styles')
     home = docs[root / 'index.html']
     graphs = [json.loads(n.text()) for n in home.find('script')
               if n.attrs.get('type') == 'application/ld+json']

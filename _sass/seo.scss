@@ -49,13 +49,14 @@
 .subPageContainer footer { grid-column: 1 / -1; }
 .markdown-body a { color: #8a3700; }
 @media (min-width: 993px) {
-  .container { grid-template-rows: 115px minmax(940px, auto) auto auto; }
+  .container:not(.subPageContainer) { grid-template-rows: 115px minmax(940px, auto) auto auto; }
   .appInfo { padding-top: 100px; }
 }
 @media (max-width: 992px) {
   .imageWrapper { height: auto; background: #373a3c; }
   .headerBackground { height: auto; }
-  .container { grid-template-rows: 95px auto auto auto auto; }
+  .container:not(.subPageContainer) { grid-template-rows: 95px auto auto auto auto; }
+  .subPageContainer { grid-template-rows: 95px auto auto auto auto; }
   .appInfo { padding: 40px 12px 0; }
   .appNamePriceContainer { flex: 0 0 100%; align-items: center; margin: 20px 0 0; }
   .appName { margin-top: 0; }
