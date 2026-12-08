@@ -1,10 +1,9 @@
 ---
 layout: page
 title: Privacy Policy
+description: "Read how PixFace handles photos, app usage, purchases and personal information, and learn about your privacy choices."
 include_in_header: false
 ---
-
-## Privacy Policy
 
 Orxan Kerimli operates PixFace ("we", "us", or "our"). This policy explains how we handle information when you use our app, visit our website, or contact us.
 

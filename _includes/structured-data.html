@@ -1,0 +1,50 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ '/' | absolute_url }}#website",
+      "name": "PixFace",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "{{ '/' | absolute_url }}#app",
+      "name": "PixFace: Photo Editor & Blur",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "description": {{ site.app_description | jsonify }},
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS, iPadOS",
+      "image": {{ site.social_image | absolute_url | jsonify }},
+      "installUrl": {{ site.appstore_link | jsonify }},
+      "downloadUrl": {{ site.appstore_link | jsonify }},
+      "author": { "@type": "Person", "name": {{ site.your_name | jsonify }} },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": {{ site.appstore_link | jsonify }},
+        "description": "Free to download. Optional in-app purchases unlock premium presets, creative assets and watermark removal."
+      },
+      "featureList": [
+        {% for feature in site.data.landing.features %}{{ feature.title | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ '/' | absolute_url }}#faq",
+      "mainEntity": [
+        {% for faq in site.data.landing.faq %}
+        {
+          "@type": "Question",
+          "name": {{ faq.question | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ faq.answer | jsonify }} }
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>

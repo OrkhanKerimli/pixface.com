@@ -1,0 +1,78 @@
+features:
+  - id: face-blur
+    title: Blur or pixelate faces in photos
+    description: "Choose which faces to cover before you share a photo. Use blur for a softer look, pixelation for a mosaic effect, or cover a face with a mask or sticker. Review each selected face in the finished image."
+  - id: profile-pictures
+    title: Create a profile picture
+    description: "Build a profile picture from your own portrait. Combine a cutout with a different background, then add an outline or stickers to give it your style. Keep your face centered so it works in a small profile crop."
+  - id: backgrounds
+    title: Change your photo background
+    description: "Remove the original background and replace it with a solid color, gradient or image. Try a simple background for a portrait, or a contrasting color to make your cutout stand out."
+  - id: presets
+    title: Start with a photo preset
+    description: "Pick a ready-made look, add your photo and customize the design. A preset gives you a starting point when you want to try a new profile picture or experiment with a portrait."
+  - id: filters
+    title: Apply photo filters and effects
+    description: "Explore filters and photo effects to change the mood of your edit. Try different looks on the same photo, then combine your choice with a background that suits it."
+  - id: stickers
+    title: Add stickers and outlines
+    description: "Add a sticker as a finishing touch or use an outline to separate a portrait from its background. Save the finished image to Photos or share it from PixFace."
+
+screenshots:
+  - src: /assets/store/hide-faces.jpg
+    alt: "PixFace face masking examples with blur, pixelation and creative face covers"
+    caption: "Choose how to cover selected faces."
+    width: 779
+    height: 1386
+  - src: /assets/store/profile-pictures.jpg
+    alt: "Profile picture designs made with portrait cutouts and colorful backgrounds in PixFace"
+    caption: "Make a profile picture from your portrait."
+    width: 779
+    height: 1386
+  - src: /assets/store/backgrounds.jpg
+    alt: "PixFace photo background editing examples with different portrait backgrounds"
+    caption: "Try a new background for your photo."
+    width: 779
+    height: 1386
+
+steps:
+  - title: Choose a photo or preset
+    description: "Open PixFace and choose a photo to edit, or start with a ready-made preset."
+  - title: Customize your edit
+    description: "Change the background, try a filter, add creative details or select the faces you want to cover."
+  - title: Save or share
+    description: "Check your finished edit, then save it to Photos or share it. Premium removes the watermark from saved and shared images."
+
+faq:
+  - question: "How do I blur a face in a photo on iPhone?"
+    answer: "Open a photo in PixFace, select the face you want to cover and apply blur. Review the result before saving or sharing, especially when there are several people in the photo."
+    link: /#face-blur
+    link_label: "Explore face blur"
+  - question: "Can I pixelate a face instead of blurring it?"
+    answer: "Yes. PixFace offers pixelation as well as blur, so you can cover selected faces with a mosaic effect. You can also use masks or stickers for a different look."
+    link: /#face-blur
+    link_label: "See face covering options"
+  - question: "How can I hide one face in a group photo?"
+    answer: "Choose the face you want to cover in PixFace and apply blur, pixelation or a mask. You can choose which faces to hide while leaving others visible; check the whole photo before you share it."
+    link: /#face-blur
+    link_label: "Learn about selective face editing"
+  - question: "How do I make a profile picture with PixFace?"
+    answer: "Start with a portrait or a preset, then combine your photo with a new background. Add stickers or an outline if you want, and save the image for use as your profile picture."
+    link: /#profile-pictures
+    link_label: "Explore profile pictures"
+  - question: "Can I change a photo background on iPhone?"
+    answer: "Yes. PixFace lets you remove the original background and replace it with a solid color, gradient or another image. You can use the result in a profile picture or another photo edit."
+    link: /#backgrounds
+    link_label: "Explore photo backgrounds"
+  - question: "Can I add filters, stickers and outlines to photos?"
+    answer: "Yes. PixFace includes photo filters and effects, stickers and outlines. Use a preset as a starting point or combine these tools in your own edit."
+    link: /#filters
+    link_label: "Explore photo effects"
+  - question: "Is PixFace free to download?"
+    answer: "PixFace is free to download with optional in-app purchases. PixFace Premium unlocks premium presets and creative assets and removes the watermark from saved and shared images. Subscription options and prices are shown in the app."
+    link: /#download
+    link_label: "Get PixFace"
+  - question: "Which devices can I use PixFace on?"
+    answer: "PixFace is available for iPhone and iPad. Check its App Store listing for the current operating system requirements and compatibility with your device."
+    link: https://apps.apple.com/app/id1560982234
+    link_label: "Check App Store compatibility"

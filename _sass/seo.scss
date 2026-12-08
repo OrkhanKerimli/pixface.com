@@ -1,0 +1,99 @@
+.skipLink {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 10;
+  padding: 14px;
+  background: #fff;
+  color: #111;
+}
+.skipLink:focus { top: 12px; }
+:focus-visible { outline: 3px solid #1865ad; outline-offset: 5px; }
+[id] { scroll-margin-top: 24px; }
+.container > * { min-width: 0; }
+.appName { font-size: 3rem; font-weight: 700; }
+.appNamePriceContainer { flex: 1; }
+.appPrice { font-size: 1.6rem; line-height: 1.5; }
+.heroHeading { font-size: clamp(3.2rem, 4vw, 4.6rem); line-height: 1.12; color: #fff; margin-bottom: 22px; }
+.deviceNote { width: 100%; color: #1b1b1b; font-size: 1.6rem; margin-top: 18px; }
+.appStore { width: 220px; height: 75px; max-width: 100%; object-fit: contain; }
+.landingContent { grid-area: c; padding-bottom: 24px; }
+.seoSection { padding: 56px 0; line-height: 1.65; color: #1b1b1b; }
+.seoSection + .seoSection { border-top: 1px solid rgba(0, 0, 0, .15); }
+.seoSection h2 { font-size: clamp(2.6rem, 3vw, 3.4rem); line-height: 1.2; margin-bottom: 24px; }
+.seoSection h3 { font-size: 2.2rem; line-height: 1.3; margin-bottom: 12px; }
+.seoSection p { font-size: 1.8rem; }
+.sectionIntro { max-width: 760px; margin-bottom: 32px; }
+.featureGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 48px; }
+.screenshotGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.screenshotGrid img { display: block; width: 100%; height: auto; border-radius: 20px; background: #000; }
+.screenshotGrid figcaption { font-size: 1.6rem; margin-top: 12px; }
+.editingSteps { padding-left: 28px; }
+.editingSteps li { padding-left: 8px; margin-bottom: 24px; }
+.editingSteps li:last-child { margin-bottom: 0; }
+.faqSection details { border-bottom: 1px solid rgba(0, 0, 0, .2); padding: 20px 0; }
+.faqSection summary { cursor: pointer; font-weight: 650; font-size: 2rem; }
+.faqSection details p { margin-top: 12px; max-width: 850px; }
+.seoSection a:link, .seoSection a:visited { color: #242424; text-decoration: underline; text-underline-offset: 4px; }
+.downloadSection { text-align: center; }
+.downloadSection p { max-width: 680px; margin: 0 auto 28px; }
+.footerLinks { flex-wrap: wrap; gap: 16px 28px; justify-content: center; }
+.footerLinks a { margin: 0; }
+.brand { display: flex; gap: 14px; align-items: center; margin-right: 24px; font-weight: 700; }
+.brand:link, .brand:visited { color: $header-title-color; }
+.brand .headerIcon { clip-path: none; border-radius: 12px; }
+.subPageHeaderBackground .brand { color: #111; }
+.scroll a { font-size: 1.6rem; }
+.subPageContainer { min-height: 100vh; }
+.subPageContainer .page h1 { margin-bottom: 28px; }
+.subPageContainer footer { grid-column: 1 / -1; }
+.markdown-body a { color: #8a3700; }
+@media (min-width: 993px) {
+  .container { grid-template-rows: 115px minmax(940px, auto) auto auto; }
+  .appInfo { padding-top: 100px; }
+}
+@media (max-width: 992px) {
+  .imageWrapper { height: auto; background: #373a3c; }
+  .headerBackground { height: auto; }
+  .container { grid-template-rows: 95px auto auto auto auto; }
+  .appInfo { padding: 40px 12px 0; }
+  .appNamePriceContainer { flex: 0 0 100%; align-items: center; margin: 20px 0 0; }
+  .appName { margin-top: 0; }
+  .appDescriptionContainer { margin-top: 24px; max-width: 640px; }
+  .heroHeading, .deviceNote { text-align: center; color: #fff; }
+  .downloadButtonsContainer { margin-top: 26px; }
+  .landingContent { background: $body-color; margin: 0 -15px; padding: 16px 24px; }
+  footer { background: $body-color; margin: 0 -15px; padding: 0 24px; }
+  .screenshotGrid { gap: 16px; }
+  .scroll { height: 95px; padding: 0; margin-top: 0; justify-content: flex-end; }
+  header { margin-right: 0; }
+  .brand { margin-right: 12px; }
+  .subPageHeaderBackground { background: #fff; }
+  .subPageContainer footer { background: #fff; margin: 0; }
+}
+@media (max-width: 600px) {
+  .appInfo { padding-top: 24px; }
+  .appIconLarge { width: 96px; height: 96px; clip-path: none; border-radius: 24px; }
+  .appNamePriceContainer { margin-top: 12px; }
+  .featureGrid { grid-template-columns: 1fr; gap: 28px; }
+  .screenshotGrid { grid-template-columns: 1fr; max-width: 330px; margin: auto; gap: 32px; }
+  .seoSection { padding: 36px 0; }
+  .seoSection h3 { font-size: 2rem; }
+  .appDescriptionContainer { font-size: 2rem; }
+  .brand { gap: 8px; font-size: 1.8rem; }
+  .brand .headerIcon { width: 36px; height: 36px; }
+  nav > ul li { padding-left: 12px; }
+  nav > ul li:first-child { padding-left: 0; }
+  nav > ul li:last-child { padding-right: 0; }
+  .scroll a { font-size: 1.4rem; }
+  .footerLinks { flex-direction: row; }
+  .footerLinks a { margin-top: 0; }
+}
+@media (max-width: 360px) {
+  .heroHeading { font-size: 2.8rem; }
+  .appDescriptionContainer { font-size: 1.8rem; }
+  .brand { flex-shrink: 0; margin-right: 8px; gap: 6px; font-size: 1.6rem; }
+  .brand .headerIcon { width: 28px; height: 28px; border-radius: 8px; }
+  .scroll a { font-size: 1.3rem; }
+  nav > ul li { padding-left: 10px; }
+}

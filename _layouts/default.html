@@ -4,9 +4,10 @@
 {% include head.html %}
 
 <body>
+    <a class="skipLink" href="#main">Skip to content</a>
     <div class="imageWrapper">
             <div class="headerBackground">
-                <div class="container">
+                <main class="container" id="main">
                     {% include header.html %}
                     <div class="iphonePreview">
 
@@ -21,9 +22,7 @@
                             </video>
                         </div>  
                         
-                        <img class="iphoneScreen hidden" src="" alt="PixFace photo edit with a color portrait, a grainy black-and-white background, and the message Make every photo yours">
-
-                        {% include screencontent.html %}
+                        <img class="iphoneScreen" src="{{ '/assets/store/hero.jpg' | relative_url }}" width="506" height="1100" fetchpriority="high" alt="PixFace photo edit with a color portrait, a grainy black-and-white background, and the message Make every photo yours">
 
                     </div>
                     <div class="appInfo">
@@ -35,32 +34,33 @@
                                     </clipPath>
                                 </defs>
                             </svg>
-                            <img class="appIconLarge" src="{{ site.app_icon | relative_url }}">
+                            <img class="appIconLarge" src="{{ site.app_icon | relative_url }}" width="120" height="120" alt="PixFace app icon">
                         </div>
                         <div class="appNamePriceContainer">
-                            <h1 class="appName">
+                            <p class="appName">
                                 {{ site.app_name }}
-                            </h1>
-                            <h2 class="appPrice">
+                            </p>
+                            <p class="appPrice">
                                 {{ site.app_price }}
-                            </h2>
+                            </p>
                         </div>
                         <div class="appDescriptionContainer">
+                            <h1 class="heroHeading">{{ site.hero_heading }}</h1>
                             <p class ="appDescription">
                                 {{ site.app_description }}
                             </p>
                         </div>
                         <div class="downloadButtonsContainer">
                             {% if site.playstore_link %}
-                                <a class="playStoreLink" href="{{site.playstore_link}}"><img class="playStore" src="assets/playstore.png"></a>
+                                <a class="playStoreLink" href="{{site.playstore_link}}"><img class="playStore" src="{{ '/assets/playstore.png' | relative_url }}" alt="Get PixFace on Google Play"></a>
                             {% endif %}
-                            <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="assets/appstore.png"></a>
+                            <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="{{ '/assets/appstore.png' | relative_url }}" alt="Download PixFace on the App Store" width="220" height="75"></a>
                         </div>
+                        <p class="deviceNote">For iPhone and iPad</p>
                     </div>
-                    
+                    {% include landing-content.html %}
                     {% include footer.html %}
-                    {% include appstoreimages.html %}
-                </div>
+                </main>
             </div>
         </div>
 </body>

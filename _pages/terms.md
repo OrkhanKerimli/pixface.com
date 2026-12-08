@@ -1,10 +1,9 @@
 ---
 layout: page
 title: Terms of Use
+description: "Read the terms for using PixFace, including subscriptions, free trials, cancellation, refunds and third-party services."
 include_in_header: false
 ---
-
-## Terms of Use
 
 Please read these Terms of Use ("Terms of Use", "Terms", "Terms and Conditions") carefully before using PixFace ("App"). The "**Subscription(s)**" shall mean a specified pricing plan and term length with associated features, functionality and volume tiers for App purchased by Customer.
 

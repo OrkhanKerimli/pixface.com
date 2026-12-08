@@ -1,0 +1,48 @@
+<div class="landingContent">
+  <section class="seoSection" id="features" aria-labelledby="features-title">
+    <h2 id="features-title">Photo editing tools for your next picture</h2>
+    <p class="sectionIntro">Make a new profile picture or choose which faces to show. PixFace brings portrait edits and face covering tools together on iPhone and iPad.</p>
+    <div class="featureGrid">
+      {% for feature in site.data.landing.features %}
+      <article id="{{ feature.id }}">
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="seoSection" id="screenshots" aria-labelledby="screenshots-title">
+    <h2 id="screenshots-title">See what you can make with PixFace</h2>
+    <div class="screenshotGrid">
+      {% for screenshot in site.data.landing.screenshots %}
+      <figure>
+        <img src="{{ screenshot.src | relative_url }}" alt="{{ screenshot.alt | escape }}" width="{{ screenshot.width }}" height="{{ screenshot.height }}" loading="lazy" decoding="async">
+        <figcaption>{{ screenshot.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="seoSection" id="how-it-works" aria-labelledby="how-title">
+    <h2 id="how-title">How to edit a photo with PixFace</h2>
+    <ol class="editingSteps">
+      {% for step in site.data.landing.steps %}
+      <li><h3>{{ step.title }}</h3><p>{{ step.description }}</p></li>
+      {% endfor %}
+    </ol>
+  </section>
+  <section class="seoSection faqSection" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions about PixFace</h2>
+    {% for faq in site.data.landing.faq %}
+    <details>
+      <summary>{{ faq.question }}</summary>
+      <p class="faqAnswer">{{ faq.answer }}</p>
+      <p><a href="{{ faq.link | relative_url }}">{{ faq.link_label }} <span aria-hidden="true">→</span></a></p>
+    </details>
+    {% endfor %}
+  </section>
+  <section class="seoSection downloadSection" id="download" aria-labelledby="download-title">
+    <h2 id="download-title">Make your next photo yours</h2>
+    <p>Get PixFace for iPhone and iPad. Free to download, with optional in-app purchases for premium presets, creative assets and watermark removal.</p>
+    <a class="appStoreLink" href="{{ site.appstore_link }}"><img class="appStore" src="{{ '/assets/appstore.png' | relative_url }}" alt="Download PixFace on the App Store" width="220" height="75" loading="lazy"></a>
+  </section>
+</div>
