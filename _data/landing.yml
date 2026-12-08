@@ -1,6 +1,6 @@
 features:
   - id: face-blur
-    title: Blur or pixelate faces in photos
+    title: Hide faces in photos
     description: "Choose which faces to cover before you share a photo. Use blur for a softer look, pixelation for a mosaic effect, or cover a face with a mask or sticker. Review each selected face in the finished image."
   - id: profile-pictures
     title: Create a profile picture
@@ -38,18 +38,18 @@ screenshots:
 steps:
   - title: Choose a photo or preset
     description: "Open PixFace and choose a photo to edit, or start with a ready-made preset."
-  - title: Customize your edit
-    description: "Change the background, try a filter, add creative details or select the faces you want to cover."
+  - title: Choose which faces to hide
+    description: "Cover selected faces with a mask, sticker or another face effect. You can also change the background and add creative details."
   - title: Save or share
     description: "Check your finished edit, then save it to Photos or share it. Premium removes the watermark from saved and shared images."
 
 faq:
-  - question: "How do I blur a face in a photo on iPhone?"
-    answer: "Open a photo in PixFace, select the face you want to cover and apply blur. Review the result before saving or sharing, especially when there are several people in the photo."
+  - question: "How do I hide a face in a photo on iPhone?"
+    answer: "Open a photo in PixFace, select the face you want to hide and choose a mask, sticker, blur or pixelation. Review the result before saving or sharing, especially when there are several people in the photo."
     link: /#face-blur
-    link_label: "Explore face blur"
-  - question: "Can I pixelate a face instead of blurring it?"
-    answer: "Yes. PixFace offers pixelation as well as blur, so you can cover selected faces with a mosaic effect. You can also use masks or stickers for a different look."
+    link_label: "Explore ways to hide faces"
+  - question: "Can I hide a face with a mosaic effect?"
+    answer: "Yes. Choose pixelation in PixFace to cover selected faces with a mosaic effect. Other face hiding options include masks, stickers and blur."
     link: /#face-blur
     link_label: "See face covering options"
   - question: "How can I hide one face in a group photo?"

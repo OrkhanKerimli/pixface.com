@@ -6,7 +6,7 @@ Research date: 2026-12-08. Production domain: https://pixface.app/ (from CNAME).
 
 | Field | Value |
 | --- | --- |
-| App | PixFace: Photo Editor & Blur |
+| App Store name at research date | PixFace: Photo Editor & Blur |
 | App Store ID | 1560982234 |
 | Bundle ID | com.orxankerimli.PixFace |
 | Version at review | 2.0.0 |
@@ -73,11 +73,13 @@ The landing page's searchable copy is in `_data/landing.yml`. Its eight FAQ answ
 | assets/store/profile-pictures.jpg | Portrait cutouts, outline and profile layouts; 779 × 1386 |
 | assets/store/full/backgrounds.png | Published store slide 5; original download |
 | assets/store/backgrounds.jpg | Original vs color and gradient backgrounds; 779 × 1386 |
-| assets/store/social.jpg | 1200 × 630 social preview |
+| assets/store/social-hide-faces.jpg | 1200 × 630 social preview focused on hiding faces in photos |
 
 Original store screenshots are excluded from the public build. Brand treatment preserves the site's peach background, dark hero and system fonts. The store screenshots use black backgrounds, white text and yellow accents.
 
 ## Keyword research and placement
+
+Site positioning: **hiding faces in photos** is the main idea. Use it in the page title, primary heading, social titles and opening copy. Blur is one option alongside masks, stickers and pixelation, and belongs in feature descriptions rather than the app's name or main titles. Keep the visible brand name PixFace. The App Store name and verbatim description above are historical source evidence, not the site's positioning.
 
 These are relevance and search intent findings, not Google search-volume estimates. Astro numbers below are **US iPhone App Store** metrics and must not be represented as Google metrics.
 
@@ -96,9 +98,10 @@ Google-side results were checked for face blur / pixelation on iPhone, profile p
 
 | Primary query family | Placement |
 | --- | --- |
-| photo editor for iPhone | Title, H1, hero, description |
-| face blur / blur faces in photos | Title, H1, hero, #face-blur, FAQ |
-| pixelate faces | Description, hero, #face-blur, FAQ |
+| hide faces in photos | Title, H1, hero, description, feature heading, FAQ |
+| photo editor for iPhone | Supporting feature copy and structured data category |
+| face blur / blur faces in photos | Feature description at #face-blur and FAQ answers |
+| pixelate faces | Feature description at #face-blur and mosaic FAQ |
 | profile picture maker | #profile-pictures, feature intro, FAQ |
 | photo background changer | #backgrounds, description, FAQ |
 
@@ -108,7 +111,7 @@ Long-tail coverage in the landing page:
 
 | Search task | Current destination |
 | --- | --- |
-| how to blur a face in a photo on iPhone | /#face-blur and FAQ |
+| how to hide a face in a photo on iPhone | /#face-blur and FAQ |
 | how to pixelate a face on iPhone | /#face-blur and FAQ |
 | how to hide one face in a group photo | /#face-blur and FAQ |
 | how to make a profile picture on iPhone | /#profile-pictures and FAQ |

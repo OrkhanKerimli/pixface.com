@@ -1,7 +1,7 @@
 <div class="landingContent">
   <section class="seoSection" id="features" aria-labelledby="features-title">
-    <h2 id="features-title">Photo editing tools for your next picture</h2>
-    <p class="sectionIntro">Make a new profile picture or choose which faces to show. PixFace brings portrait edits and face covering tools together on iPhone and iPad.</p>
+    <h2 id="features-title">Hide faces and make photos your own</h2>
+    <p class="sectionIntro">Choose which faces to show in your photos. PixFace gives you different ways to hide faces, along with tools for creating profile pictures and editing backgrounds.</p>
     <div class="featureGrid">
       {% for feature in site.data.landing.features %}
       <article id="{{ feature.id }}">
@@ -23,7 +23,7 @@
     </div>
   </section>
   <section class="seoSection" id="how-it-works" aria-labelledby="how-title">
-    <h2 id="how-title">How to edit a photo with PixFace</h2>
+    <h2 id="how-title">How to hide faces in photos with PixFace</h2>
     <ol class="editingSteps">
       {% for step in site.data.landing.steps %}
       <li><h3>{{ step.title }}</h3><p>{{ step.description }}</p></li>
@@ -41,7 +41,7 @@
     {% endfor %}
   </section>
   <section class="seoSection downloadSection" id="download" aria-labelledby="download-title">
-    <h2 id="download-title">Make your next photo yours</h2>
+    <h2 id="download-title">Hide faces in your next photo</h2>
     <p>Get PixFace for iPhone and iPad. Free to download, with optional in-app purchases for premium presets, creative assets and watermark removal.</p>
     <a class="appStoreLink" href="{{ site.appstore_link }}"><img class="appStore" src="{{ '/assets/appstore.png' | relative_url }}" alt="Download PixFace on the App Store" width="220" height="75" loading="lazy"></a>
   </section>

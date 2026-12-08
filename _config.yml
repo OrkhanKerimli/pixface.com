@@ -1,12 +1,12 @@
 #page title
-page_title                                : "PixFace: Photo Editor & Face Blur for iPhone"
+page_title                                : "PixFace: Hide Faces in Photos"
 url                                       : "https://pixface.app"
 baseurl                                   : ""
 lang                                      : en-US
-seo_description                           : "Blur or pixelate faces, create profile pictures, and change photo backgrounds with PixFace for iPhone and iPad. Free to download with in-app purchases."
-social_image                              : /assets/store/social.jpg
-social_image_alt                          : "PixFace photo editor for iPhone and iPad, with a portrait edit and the message Make every photo yours"
-hero_heading                              : "Photo editor & face blur for iPhone"
+seo_description                           : "Hide faces in photos with PixFace for iPhone and iPad. Cover selected faces in your own style, then customize backgrounds and create profile pictures."
+social_image                              : /assets/store/social-hide-faces.jpg
+social_image_alt                          : "PixFace for iPhone and iPad, with a portrait edit and the message Hide faces in photos"
+hero_heading                              : "Hide faces in photos, your way"
 
 # App Info
 ios_app_id                                : 1560982234                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
@@ -19,7 +19,7 @@ presskit_download_link                    :                                     
 app_icon                                  :  assets/pixface-icon.svg                 # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : PixFace                                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 : Free to download · In-app purchases
-app_description                           : "Blur or pixelate selected faces, create profile pictures, and change photo backgrounds. Start with a preset or make your own edit with filters, stickers and outlines."
+app_description                           : "Choose which faces to hide before you share. Cover faces in your own style, then personalize your photos with backgrounds, filters and stickers."
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
